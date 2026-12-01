@@ -4,7 +4,7 @@ const fr: SiteCopy = {
   meta: {
     title: 'Andrii Zhmuryk — Développeur IA & Fullstack · Paris',
     description:
-      "Développeur IA & Fullstack à Paris. Je conçois des applications LLM et RAG et je les mets en production : agent IA de diagnostic pour assureurs, SaaS B2B en production. 16 mois en entreprise, dont Groupe ADP et Atos. Disponible immédiatement en CDI ou CDD.",
+      "Développeur IA & Fullstack à Paris. Je conçois des applications LLM et RAG et je les mets en production : agent IA de pré-diagnostic pour le secteur de l'assurance, SaaS B2B en production. 16 mois en entreprise, dont Groupe ADP et Atos. Disponible immédiatement en CDI ou CDD.",
     ogTitle: 'Andrii Zhmuryk — Développeur IA & Fullstack',
     ogDescription:
       'Applications LLM et RAG mises en production. Un SaaS B2B en ligne, un agent IA livré chez un assureur, 16 mois en entreprise. Disponible en CDI ou CDD à Paris.',
@@ -29,14 +29,14 @@ const fr: SiteCopy = {
   stats: [
     { value: '16 mois', label: 'en entreprise' },
     { value: '1 SaaS', label: 'en production, que j’administre' },
-    { value: '5 000+', label: 'tests automatisés sur Leakia' },
+    { value: '5 000+', label: 'tests automatisés sur mon agent IA' },
     { value: '4ᵉ sur 40', label: 'hackathon cybersécurité UPEC' },
   ],
   about: {
     heading: "Une équipe où le travail va jusqu'à la mise en ligne",
     paragraphs: [
       "Je travaille sur des backends Python et sur ce qui entoure un modèle de langage : le contrat de sortie, la validation, le coût par appel, le comportement quand le fournisseur tombe. C'est la partie que presque personne ne montre, et c'est celle qui décide si un produit tient en production ou pas.",
-      "Sur Leakia, j'en ai tiré une règle que je garde : le modèle ne décide rien. Le protocole métier et le scoring sont exécutés par du code, le LLM comprend et rédige. C'est moins spectaculaire qu'un agent autonome, et c'est ce qui rend le résultat vérifiable, donc défendable devant un assureur.",
+      "Sur mon agent IA d'entreprise, j'en ai tiré une règle que je garde : le modèle ne décide rien. Le protocole métier et le scoring sont exécutés par du code, le LLM comprend et rédige. C'est moins spectaculaire qu'un agent autonome, et c'est ce qui rend le résultat vérifiable, donc défendable devant un assureur.",
       "Je cherche un poste de développeur IA ou fullstack en CDI ou en CDD, à Paris ou en Île-de-France. Je suis disponible immédiatement. Je viens avec seize mois d'entreprise : je sais entrer dans un dépôt existant, poser les bonnes questions la première semaine et livrer quelque chose d'utilisable avant la fin du premier mois.",
     ],
   },
@@ -64,7 +64,7 @@ const fr: SiteCopy = {
     question: 'Vous êtes…',
     hint: 'Choisissez une réponse : le chemin le plus court s’affiche ici.',
     explain:
-      "Votre choix est traité par une table de décision de trois lignes, écrite en code. Aucun modèle de langage ne répond ici : c'est le principe de Leakia.",
+      "Votre choix est traité par une table de décision de trois lignes, écrite en code. Aucun modèle de langage ne répond ici : c'est le principe de mon agent IA d'entreprise.",
     options: [
       {
         id: 'recruiter',
@@ -73,7 +73,7 @@ const fr: SiteCopy = {
         links: [
           { label: 'Le CV en PDF', note: 'Une page, en français', href: '@cv', download: true },
           { label: 'AI Review Responder', note: 'Un produit en ligne, avec abonnements Stripe', href: '@saas', external: true },
-          { label: 'Leakia', note: "L'agent IA livré chez un assureur", href: '#/travaux' },
+          { label: "Agent IA d'entreprise", note: "L'agent IA livré chez un assureur", href: '#/travaux' },
         ],
       },
       {
@@ -82,7 +82,7 @@ const fr: SiteCopy = {
         heading: 'Ce qui répond au référentiel',
         links: [
           { label: 'Les trois compétences', note: 'Avec les preuves et les limites', href: '#/referentiel' },
-          { label: 'Leakia', note: 'Le projet du stage, expliqué', href: '#/travaux' },
+          { label: "Agent IA d'entreprise", note: 'Le projet du stage, expliqué', href: '#/travaux' },
           { label: 'Parcours et projets', note: 'Quatre expériences, six projets', href: '#/parcours' },
         ],
       },
@@ -92,7 +92,7 @@ const fr: SiteCopy = {
         heading: 'Le code et les choix',
         links: [
           { label: 'Les dépôts publics', note: 'Sur GitHub', href: '@github', external: true },
-          { label: "L'architecture de Leakia", note: 'Pourquoi le modèle ne décide rien', href: '#/travaux' },
+          { label: "L'architecture de l'agent IA", note: 'Pourquoi le modèle ne décide rien', href: '#/travaux' },
           { label: 'Le code de ce site', note: 'Publié par une action GitHub', href: '@repo', external: true },
         ],
       },
@@ -205,14 +205,14 @@ const en: SiteCopy = {
   stats: [
     { value: '16 months', label: 'in industry' },
     { value: '1 SaaS', label: 'in production, run by me' },
-    { value: '5,000+', label: 'automated tests on Leakia' },
+    { value: '5,000+', label: 'automated tests on my AI agent' },
     { value: '4th of 40', label: 'UPEC cybersecurity hackathon' },
   ],
   about: {
     heading: 'A team where the work goes all the way to shipping',
     paragraphs: [
       'I work on Python back ends and on everything that surrounds a language model: the output contract, validation, cost per call, behaviour when the provider goes down. It is the part almost nobody shows, and it is the part that decides whether a product survives production.',
-      'Leakia gave me a rule I have kept: the model decides nothing. The business protocol and the scoring run as code; the LLM understands and writes. That is less spectacular than an autonomous agent, and it is what makes the output checkable, therefore defensible in front of an insurer.',
+      'My company AI agent gave me a rule I have kept: the model decides nothing. The business protocol and the scoring run as code; the LLM understands and writes. That is less spectacular than an autonomous agent, and it is what makes the output checkable, therefore defensible in front of an insurer.',
       'I am looking for an AI or full-stack developer role on a permanent or fixed-term contract, in Paris or Île-de-France. I am available immediately. I bring sixteen months of industry experience: I know how to get into an existing codebase, ask the right questions in week one, and ship something usable before the first month is out.',
     ],
   },
@@ -240,7 +240,7 @@ const en: SiteCopy = {
     question: 'You are…',
     hint: 'Pick an answer: the shortest path appears here.',
     explain:
-      'Your choice is handled by a three-row decision table written in code. No language model answers here: that is the principle behind Leakia.',
+      'Your choice is handled by a three-row decision table written in code. No language model answers here: that is the principle behind my company AI agent.',
     options: [
       {
         id: 'recruiter',
@@ -249,7 +249,7 @@ const en: SiteCopy = {
         links: [
           { label: 'The CV as a PDF', note: 'One page, in English', href: '@cv', download: true },
           { label: 'AI Review Responder', note: 'A live product with Stripe subscriptions', href: '@saas', external: true },
-          { label: 'Leakia', note: 'The AI agent shipped at an insurer', href: '#/travaux' },
+          { label: 'Company AI agent', note: 'The AI agent shipped at an insurer', href: '#/travaux' },
         ],
       },
       {
@@ -258,7 +258,7 @@ const en: SiteCopy = {
         heading: 'What answers the framework',
         links: [
           { label: 'The three competencies', note: 'With evidence and limits', href: '#/referentiel' },
-          { label: 'Leakia', note: 'The internship project, explained', href: '#/travaux' },
+          { label: 'Company AI agent', note: 'The internship project, explained', href: '#/travaux' },
           { label: 'Experience and projects', note: 'Four roles, six projects', href: '#/parcours' },
         ],
       },
@@ -268,7 +268,7 @@ const en: SiteCopy = {
         heading: 'The code and the choices',
         links: [
           { label: 'The public repositories', note: 'On GitHub', href: '@github', external: true },
-          { label: 'The architecture of Leakia', note: 'Why the model decides nothing', href: '#/travaux' },
+          { label: 'The architecture of the AI agent', note: 'Why the model decides nothing', href: '#/travaux' },
           { label: 'The code of this site', note: 'Published by a GitHub action', href: '@repo', external: true },
         ],
       },

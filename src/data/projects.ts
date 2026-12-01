@@ -7,8 +7,8 @@ import type { Project } from '@/lib/types'
  */
 export const projects: Project[] = [
   {
-    slug: 'leakia',
-    name: 'Leakia',
+    slug: 'agent-ia-confidentiel',
+    name: 'Agent IA (projet confidentiel)',
     category: 'ai-llm',
     status: 'professional',
     featured: true,
@@ -24,17 +24,15 @@ export const projects: Project[] = [
     ],
     fr: {
       tagline:
-        "Agent IA de pré-diagnostic de fuite d'eau pour assureurs, où le modèle ne décide rien",
+        "Agent IA de pré-diagnostic pour le secteur de l'assurance, où le modèle ne décide rien",
       problem:
-        "Quand un assuré déclare un dégât des eaux, l'assureur doit trancher vite : quelle gravité, quelle origine, faut-il envoyer un plombier ou un expert. Ce tri se fait au téléphone, prend du temps et dépend de qui décroche. Leakia mène l'entretien à la place de l'humain et rend un rapport exploitable.",
+        "Quand un assuré déclare un sinistre, l'assureur doit trancher vite sur la suite à donner. Ce tri se fait au téléphone, prend du temps et dépend de qui décroche. L'agent mène l'entretien à la place de l'humain et rend un rapport exploitable. Le nom du client et du produit sont confidentiels.",
       highlights: [
-        "L'architecture tient en une phrase : le modèle ne décide rien. Le protocole métier de 85 questions et le scoring de gravité et d'origine sont exécutés par du code déterministe ; le LLM sert à comprendre une réponse en langage naturel et à rédiger le rapport final.",
-        "Pipeline RAG sur Qdrant nourri de rapports d'intervention réels, anonymisés au préalable avec spaCy pour tenir la conformité RGPD, plus l'analyse des photos du sinistre par un modèle de vision.",
-        "Plus de 5 000 tests automatisés et une suite Playwright de bout en bout rejouée à chaque livraison, dont la vérification une par une des 286 réponses possibles du protocole.",
+        "L'architecture tient en une phrase : le modèle ne décide rien. Le protocole d'entretien et le scoring sont exécutés par du code déterministe ; le LLM sert à comprendre une réponse en langage naturel et à rédiger le rapport final.",
+        "Pipeline RAG sur Qdrant nourri de documents réels, anonymisés au préalable avec spaCy pour tenir la conformité RGPD, plus l'analyse d'images par un modèle de vision.",
+        "Plus de 5 000 tests automatisés et une suite Playwright de bout en bout rejouée à chaque livraison, dont la vérification une par une de toutes les réponses possibles du protocole.",
       ],
       metrics: [
-        { label: 'Questions du protocole métier', value: '85' },
-        { label: 'Réponses vérifiées une par une', value: '286' },
         { label: 'Tests automatisés', value: '5 000+' },
         { label: 'Mené en solo, de la conception au rapport PDF', value: '4 mois' },
       ],
@@ -42,17 +40,15 @@ export const projects: Project[] = [
         "Mission en entreprise (secteur assurance et assistance, nom confidentiel), juin à septembre 2026. Code propriétaire : je peux le détailler en entretien mais pas le publier.",
     },
     en: {
-      tagline: 'An AI water-leak triage agent for insurers, where the model decides nothing',
+      tagline: 'An AI pre-diagnosis agent for the insurance sector, where the model decides nothing',
       problem:
-        'When a policyholder reports water damage, the insurer has to judge quickly: how severe, what origin, plumber or loss adjuster. That triage happens by phone, takes time and depends on who picks up. Leakia runs the interview instead and returns a usable report.',
+        'When a policyholder reports a claim, the insurer has to decide quickly what happens next. That triage happens by phone, takes time and depends on who picks up. The agent runs the interview instead and returns a usable report. The client and product names are confidential.',
       highlights: [
-        'The architecture fits in one sentence: the model decides nothing. The 85-question business protocol and the severity/origin scoring run as deterministic code; the LLM is there to understand a free-text answer and to write the final report.',
-        'A RAG pipeline on Qdrant fed with real intervention reports, anonymised up front with spaCy to stay GDPR-compliant, plus vision-model analysis of the claim photos.',
-        'Over 5,000 automated tests and an end-to-end Playwright suite replayed on every release, including one-by-one verification of all 286 possible protocol answers.',
+        'The architecture fits in one sentence: the model decides nothing. The interview protocol and the scoring run as deterministic code; the LLM is there to understand a free-text answer and to write the final report.',
+        'A RAG pipeline on Qdrant fed with real documents, anonymised up front with spaCy to stay GDPR-compliant, plus vision-model image analysis.',
+        'Over 5,000 automated tests and an end-to-end Playwright suite replayed on every release, including one-by-one verification of all possible protocol answers.',
       ],
       metrics: [
-        { label: 'Business-protocol questions', value: '85' },
-        { label: 'Answers verified one by one', value: '286' },
         { label: 'Automated tests', value: '5,000+' },
         { label: 'Built solo, from design to PDF report', value: '4 months' },
       ],
