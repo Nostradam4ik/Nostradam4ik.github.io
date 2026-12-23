@@ -167,8 +167,8 @@ export const education: EducationEntry[] = [
     school: 'Lycée A. Chérioux',
     period: '2021 — 2023',
     degree: {
-      fr: 'Bac STI2D, spécialité SIN',
-      en: 'French baccalaureate STI2D, digital systems',
+      fr: 'Baccalauréat technologique, spécialité Systèmes d’information et numérique (STI2D SIN)',
+      en: 'French high school diploma (Baccalauréat), IT and digital systems track (STI2D SIN)',
     },
   },
 ]
@@ -223,6 +223,7 @@ export const skillGroups: SkillGroup[] = [
     label: { fr: 'IA et données', en: 'AI and data' },
     items: [
       'LLM (Mistral AI, OpenAI, Groq)',
+      'Claude (Claude Code)',
       'RAG',
       'Embeddings',
       'Qdrant',
